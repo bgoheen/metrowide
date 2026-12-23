@@ -71,7 +71,7 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <a href="#main" class="skip-link">Skip to content</a>
 <header class="site-header" id="siteHeader">
 <div class="hdr">
-<a href="/" class="logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#FF4F1A"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#0C1538" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
+<a href="/" class="logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#F16556"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#223140" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
 <nav aria-label="Main">
 <ul class="nav">
 <li class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Appraisal types <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><div class="nav-drop-menu"><a href="/divorce-appraisal">Divorce / separation</a><a href="/estate-appraisal">Estate &amp; probate</a><a href="/selling-your-home">Selling your home</a><a href="/pmi-removal-appraisal">PMI removal</a><a href="/tax-appeal-appraisal">Tax appeal</a></div></li>
@@ -84,18 +84,31 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <a href="tel:6515054400" class="hdr-phone">651-505-4400</a>
 <div class="hdr-mob">
 <a href="tel:6515054400" class="icon-btn call" aria-label="Call 651-505-4400"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"></path></svg></a>
-<button type="button" class="icon-btn menu" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
+<button type="button" class="icon-btn menu" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><svg class="i-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
 </div>
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobile">
-<a href="/">Home</a>
-<a class="sub" href="/divorce-appraisal">Divorce / separation</a><a class="sub" href="/estate-appraisal">Estate &amp; probate</a><a class="sub" href="/selling-your-home">Selling your home</a><a class="sub" href="/pmi-removal-appraisal">PMI removal</a><a class="sub" href="/tax-appeal-appraisal">Tax appeal</a>
-<a href="/service-area">Areas served</a>
+<div class="mnav-grp">
+<p class="mnav-h">Services</p>
+<a href="/divorce-appraisal">Divorce / separation</a>
+<a href="/estate-appraisal">Estate &amp; probate</a>
+<a href="/selling-your-home">Selling your home</a>
+<a href="/pmi-removal-appraisal">PMI removal</a>
+<a href="/tax-appeal-appraisal">Tax appeal</a>
+</div>
+<div class="mnav-grp">
+<p class="mnav-h">About</p>
+<a href="/about">About Ben</a>
 <a href="/#reviews">Reviews</a>
 <a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="tel:6515054400" class="mnav-call">Call 651-505-4400</a>
+<a href="/service-area">Areas served</a>
+</div>
+<div class="mnav-btns">
+<a href="/calendar" class="btn">Free consult</a>
+<a href="tel:6515054400" class="btn btn-line">651-505-4400</a>
+</div>
 </nav>
+<div class="mnav-scrim" id="mnavScrim"></div>
 </header>
 <main>
 
@@ -143,30 +156,24 @@ Metrowide Appraisals<br>
 </main>
 <footer class="site-footer">
 <div class="wrap">
-<div class="foot-cols">
-<div class="foot-col">
-<div class="foot-h">Services</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="/divorce-appraisal">Divorce appraisal</a></li><li><a href="/estate-appraisal">Estate appraisal</a></li><li><a href="/selling-your-home">Selling your home</a></li><li><a href="/pmi-removal-appraisal">PMI removal appraisal</a></li><li><a href="/tax-appeal-appraisal">Tax appeal appraisal</a></li></ul>
+<div class="foot">
+<a href="/" class="logo foot-logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#F16556"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#15202B" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
+<div>
+<p class="foot-h">Services</p>
+<ul><li><a href="/divorce-appraisal">Divorce</a></li><li><a href="/estate-appraisal">Estate</a></li><li><a href="/selling-your-home">Selling</a></li><li><a href="/pmi-removal-appraisal">PMI removal</a></li><li><a href="/tax-appeal-appraisal">Tax appeal</a></li></ul>
 </div>
-<div class="foot-col">
-<div class="foot-h">About</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="/about">About Ben</a></li><li><a href="/blog">Blog</a></li><li><a href="/service-area">Areas served</a></li><li><a href="/privacy">Privacy policy</a></li></ul>
+<div>
+<p class="foot-h">About</p>
+<ul><li><a href="/about">About Ben</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/blog">Blog</a></li><li><a href="/service-area">Areas served</a></li><li><a href="/privacy">Privacy policy</a></li></ul>
 </div>
-<div class="foot-col">
-<div class="foot-h">Say hello</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="tel:6515054400">651-505-4400</a></li><li><a href="mailto:hello&#64;metrowide.co">hello&#64;metrowide.co</a></li><li>Serving the Twin Cities&nbsp;metro</li><li class="copy">&copy; 2026 Metrowide&nbsp;Appraisals</li></ul>
+<div class="foot-contact">
+<p class="foot-h">Contact</p>
+<ul><li><a href="tel:6515054400">651-505-4400</a></li><li><a href="mailto:hello&#64;metrowide.co">hello&#64;metrowide.co</a></li></ul>
 </div>
+<p class="foot-copy">&copy; 2026 Metrowide&nbsp;Appraisals</p>
 </div>
-<a href="/" class="foot-logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#FF4F1A"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#0C1538" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
 </div>
 </footer>
-<div class="callbar">
-<a href="tel:6515054400" aria-label="Call 651-505-4400">651-505-4400</a>
-<a href="/calendar" class="book">Free consult</a>
-</div>
 <script src="/js/site.js" defer></script>
 </body>
 </html>

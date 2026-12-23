@@ -19,43 +19,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Permanent+Marker&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
-<style>
-/* homepage only */
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.tag{background:var(--cream)}
-.rating .g{width:20px;height:20px;flex-shrink:0}
-.band{background:var(--cream);color:var(--navy);border-bottom:2px solid rgba(12,21,56,.12);overflow:hidden;padding:15px 0;font-family:var(--f-display);font-size:22px;letter-spacing:1px;text-transform:uppercase;line-height:1.2}
-.band-track{display:flex;width:max-content;animation:mw-band 70s linear infinite}
-.band:hover .band-track{animation-play-state:paused}
-.band .star{color:var(--orange)}
-/* hero: white headline, one orange phrase, so the button is the loudest orange on screen */
-.hero h1{color:var(--white)}
-.hero h1 .hl{color:var(--orange)}
-.btn-hero{box-shadow:0 0 0 4px rgba(255,79,26,.25);padding:20px 36px}
-.btn-hero .nudge{display:inline-block;animation:mw-nudge 1.6s ease-in-out infinite}
-@keyframes mw-nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
-.icon-btn.call{background:transparent;border:2px solid var(--white);color:var(--white)}
-@media (max-width:760px){.btn-hero{padding:19px 16px;font-size:21px;gap:8px;white-space:nowrap}}
-.band-grp{display:flex;flex-shrink:0;white-space:nowrap}
-.band-grp span{margin-right:30px}
-@keyframes mw-band{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (max-width:760px){.band{font-size:18px;padding:12px 0}.band-track{animation-duration:55s}}
-@media (prefers-reduced-motion:reduce){.band-track,.btn-hero .nudge{animation:none}}
-/* hero review card */
-.hero-review{flex:1 1 320px;max-width:380px;position:relative;margin:0 auto}
-.hr-card{margin:0;background:var(--cream);color:var(--navy);border-radius:32px;padding:30px 28px;transform:rotate(2deg);box-shadow:10px 10px 0 var(--orange)}
-.hr-stars{color:var(--gold);font-size:22px;letter-spacing:3px}
-.hr-card blockquote{display:flex;flex-direction:column;gap:12px;margin-top:10px}
-.hr-big{font-family:var(--f-display);font-size:38px;line-height:1.02;text-transform:uppercase;text-wrap:balance}
-.hr-full{font-size:16px}
-.hr-who{display:flex;align-items:center;gap:12px;margin-top:18px;line-height:1.3}
-.hr-who img{width:48px;height:48px;border-radius:999px;object-fit:cover;border:2px solid var(--navy)}
-.hr-who span span{font-size:14px}
-.hero h1{font-size:clamp(52px,8.4vw,122px)}
-@media (min-width:761px){.hero-review{flex:0 0 330px}.hr-card{padding:28px 24px}.hr-big{font-size:33px}}
-@media (min-width:761px) and (max-width:1099px){.hero-review{flex:0 0 290px}.hr-big{font-size:29px}}
-@media (max-width:760px){.hero-review{max-width:none;padding:0 6px 10px}.hr-big{font-size:32px}}
-</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -238,7 +201,7 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <a href="#main" class="skip-link">Skip to content</a>
 <header class="site-header" id="siteHeader">
 <div class="hdr">
-<a href="/" class="logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#FF4F1A"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#0C1538" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
+<a href="/" class="logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#F16556"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#223140" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
 <nav aria-label="Main">
 <ul class="nav">
 <li class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Appraisal types <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><div class="nav-drop-menu"><a href="/divorce-appraisal">Divorce / separation</a><a href="/estate-appraisal">Estate &amp; probate</a><a href="/selling-your-home">Selling your home</a><a href="/pmi-removal-appraisal">PMI removal</a><a href="/tax-appeal-appraisal">Tax appeal</a></div></li>
@@ -251,18 +214,31 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <a href="tel:6515054400" class="hdr-phone">651-505-4400</a>
 <div class="hdr-mob">
 <a href="tel:6515054400" class="icon-btn call" aria-label="Call 651-505-4400"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"></path></svg></a>
-<button type="button" class="icon-btn menu" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
+<button type="button" class="icon-btn menu" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><svg class="i-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path></svg></button>
 </div>
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobile">
-<a href="/" aria-current="page">Home</a>
-<a class="sub" href="/divorce-appraisal">Divorce / separation</a><a class="sub" href="/estate-appraisal">Estate &amp; probate</a><a class="sub" href="/selling-your-home">Selling your home</a><a class="sub" href="/pmi-removal-appraisal">PMI removal</a><a class="sub" href="/tax-appeal-appraisal">Tax appeal</a>
-<a href="/service-area">Areas served</a>
-<a href="#reviews">Reviews</a>
+<div class="mnav-grp">
+<p class="mnav-h">Services</p>
+<a href="/divorce-appraisal">Divorce / separation</a>
+<a href="/estate-appraisal">Estate &amp; probate</a>
+<a href="/selling-your-home">Selling your home</a>
+<a href="/pmi-removal-appraisal">PMI removal</a>
+<a href="/tax-appeal-appraisal">Tax appeal</a>
+</div>
+<div class="mnav-grp">
+<p class="mnav-h">About</p>
+<a href="/about">About Ben</a>
+<a href="/#reviews">Reviews</a>
 <a href="/blog">Blog</a>
-<a href="/about">About</a>
-<a href="tel:6515054400" class="mnav-call">Call 651-505-4400</a>
+<a href="/service-area">Areas served</a>
+</div>
+<div class="mnav-btns">
+<a href="/calendar" class="btn">Free consult</a>
+<a href="tel:6515054400" class="btn btn-line">651-505-4400</a>
+</div>
 </nav>
+<div class="mnav-scrim" id="mnavScrim"></div>
 </header>
 <main id="main">
 
@@ -271,39 +247,33 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <div class="hero-copy">
 <span class="kicker">An honest answer on</span>
 <h1 id="hero-h">What's your home <span class="hl">really worth?</span></h1>
-<p class="hero-sub">The real number, from someone who's walked through your&nbsp;home.</p>
+<p class="hero-sub">The real number, from a <strong>Certified Residential Appraiser</strong> who's walked through your&nbsp;home.</p>
 <div class="hero-actions">
-<a href="/calendar" class="btn btn-lg btn-hero">Schedule my free consult <span class="nudge" aria-hidden="true">&rarr;</span></a>
-<a href="tel:6515054400" class="hero-call">or call 651-505-4400</a>
+<a href="/calendar" class="btn">Schedule my free consult <span aria-hidden="true">&rarr;</span></a>
+<a href="tel:6515054400" class="btn btn-line-light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"></path></svg>651-505-4400</a>
 </div>
-<a href="https://maps.app.goo.gl/CwZ1ora6D4khSx4t9" target="_blank" rel="noopener" class="rating">
-<svg class="g" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.58c2.08-1.92 3.28-4.74 3.28-8.1z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.58-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"></path></svg><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"></path></svg><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"></path></svg><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"></path></svg><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"></path></svg></span>
-<strong>4.7</strong><span class="muted">from 64 Google reviews</span>
-</a>
 </div>
 <div class="hero-review">
-<figure class="hr-card">
-<div class="hr-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-<blockquote>
-<span class="hr-big">&ldquo;A fabulously quick<br> turnaround&rdquo;</span>
-<span class="hr-full">"Prompt, personable, answered all of my questions and a fabulously quick turnaround for the&nbsp;report."</span>
-</blockquote>
-<figcaption class="hr-who"><img src="images/Amelia_V.jpg" alt="" width="48" height="48"><span><strong>Amelia V.</strong><br><span>Mendota Heights</span></span></figcaption>
+<figure>
+<figcaption class="who"><img src="images/Lila_S.jpeg" alt="" width="56" height="56"><span><strong>Lila S.</strong><br><span class="where">Shoreview</span></span></figcaption>
+<blockquote>"The report was organized and easy to read and&nbsp;understand."</blockquote>
 </figure>
+<a href="https://maps.app.goo.gl/CwZ1ora6D4khSx4t9" target="_blank" rel="noopener" class="rating"><svg class="g" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.58c2.08-1.92 3.28-4.74 3.28-8.1z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.58-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg><strong>4.7</strong><span class="star" aria-hidden="true">&#9733;</span><span class="muted">64 Google reviews</span></a>
 </div>
 </section>
 </div>
-<div class="band">
-<p class="sr-only">3-5 day turnaround, 25 years of experience, Court-ready reports, No sales&nbsp;pressure</p>
-<div class="band-track" aria-hidden="true"><div class="band-grp"><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span></div><div class="band-grp"><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span><span>3-5 day turnaround</span><span class="star">&#9733;</span><span>25 years of experience</span><span class="star">&#9733;</span><span>Court-ready reports</span><span class="star">&#9733;</span><span>No sales pressure</span><span class="star">&#9733;</span></div></div>
-</div>
 
+<div class="facts">
+<ul>
+<li><strong>25 years</strong><span>appraising Twin Cities homes</span></li>
+<li><strong>3-5 days</strong><span>usual time from home visit to&nbsp;report</span></li>
+<li><strong>Court-ready</strong><span>reports for divorce and&nbsp;probate</span></li>
+</ul>
+</div>
 
 <section class="sec" id="menu" aria-labelledby="menu-h">
 <div class="wrap">
-<div class="sec-head">
 <h2 class="h-xl" id="menu-h">What brings you here?</h2>
-</div>
 <div class="grid3">
 <a href="/divorce-appraisal" class="svc-card lift">
 <span class="svc-title">Divorce / separation</span>
@@ -321,69 +291,55 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <span class="svc-more">Learn more &rarr;</span>
 </a>
 </div>
-<div class="notsure">
-<div class="notsure-text">
-<span class="notsure-title">Not sure?</span>
-<span>Tell me what's going on. I'll tell you what you need, and what you don't.</span>
-</div>
-<a href="/calendar" class="btn">Ask me, it's free</a>
-</div>
+<p class="notsure"><strong>Not sure?</strong> Tell me what's going on and I'll tell you what you need. <a href="/calendar">Ask me, it's free</a></p>
 </div>
 </section>
 
-<section class="reviews" id="reviews" aria-labelledby="reviews-h">
+<section class="sec band-tan sample" id="report" aria-labelledby="report-h">
 <div class="wrap">
-<span class="kicker">64 reviews and counting</span>
+<h2 class="h-xl" id="report-h">See what you'll get</h2>
+<p class="lead">A clear, organized report. Your value and how I got there come first, in plain language. Photos, floor plan, comparable sales and market data&nbsp;follow.</p>
+<div class="sample-pages">
+<figure class="sheet"><img src="images/sample-report-glance.webp" alt="Sample report page titled Your appraisal at a glance, with the opinion of value and how it was reached" width="1000" height="1294" loading="lazy"><figcaption>Your value on one page</figcaption></figure>
+<figure class="sheet"><img src="images/sample-report-cover.webp" alt="Sample appraisal report cover" width="1000" height="1294" loading="lazy"><figcaption>Made for your home</figcaption></figure>
+<figure class="sheet"><img src="images/sample-report-market.webp" alt="Sample report page titled Market trends, with a chart of home prices through the year" width="1000" height="1294" loading="lazy"><figcaption>Your local market</figcaption></figure>
+</div>
+<p class="fine">Sample pages. The home and figures are made&nbsp;up.</p>
+</div>
+</section>
+
+<section class="sec" id="reviews" aria-labelledby="reviews-h">
+<div class="wrap">
 <h2 class="h-xl" id="reviews-h">People say nice things</h2>
 <div class="grid3">
-<figure class="quote-card">
-<blockquote>
-<span class="quote-big">&ldquo;Plain, easy to understand terms&rdquo;</span>
-<span>"Very professional and explained the appraisal process in plain, easy to understand terms. Quick turnaround&nbsp;time!"</span>
-</blockquote>
-<figcaption class="quote-who"><img src="images/Michelle_G.jpg" alt="" width="52" height="52" loading="lazy"><span><strong>Michelle G.</strong><br><span class="where">Minneapolis</span></span></figcaption>
-</figure>
-<figure class="quote-card">
-<blockquote>
-<span class="quote-big">&ldquo;Always kept me updated&rdquo;</span>
-<span>"Great customer service, always kept me updated. Got all 3 appraisals done quickly with great&nbsp;quality."</span>
-</blockquote>
-<figcaption class="quote-who"><img src="images/Laura_D.jpeg" alt="" width="52" height="52" loading="lazy"><span><strong>Laura D.</strong><br><span class="where">White Bear Lake</span></span></figcaption>
-</figure>
-<figure class="quote-card">
-<blockquote>
-<span class="quote-big">&ldquo;Scheduling was a breeze&rdquo;</span>
-<span>"Answered all my questions, scheduling was a breeze, valued the property quickly with really fast&nbsp;turnaround!"</span>
-</blockquote>
-<figcaption class="quote-who"><img src="images/Amanda_H.jpeg" alt="" width="52" height="52" loading="lazy"><span><strong>Amanda H.</strong><br><span class="where">Minneapolis</span></span></figcaption>
-</figure>
+<figure class="review-card"><figcaption class="who"><img src="images/Michelle_G.jpg" alt="" width="56" height="56" loading="lazy"><span><strong>Michelle G.</strong><br><span class="where">Minneapolis</span></span></figcaption><blockquote>"Very professional and explained the appraisal process in plain, easy to understand terms. Quick turnaround&nbsp;time!"</blockquote></figure>
+<figure class="review-card"><figcaption class="who"><img src="images/Laura_D.jpeg" alt="" width="56" height="56" loading="lazy"><span><strong>Laura D.</strong><br><span class="where">White Bear Lake</span></span></figcaption><blockquote>"Great customer service, always kept me updated. Got all 3 appraisals done quickly with great&nbsp;quality."</blockquote></figure>
+<figure class="review-card"><figcaption class="who"><img src="images/Amanda_H.jpeg" alt="" width="56" height="56" loading="lazy"><span><strong>Amanda H.</strong><br><span class="where">Minneapolis</span></span></figcaption><blockquote>"Answered all my questions, scheduling was a breeze, valued the property quickly with really fast&nbsp;turnaround!"</blockquote></figure>
 </div>
-<div class="grid3" style="margin-top:16px">
-<p class="mini-quote"><strong>"Thorough, friendly, and professional!"</strong><br>Kelly S., Brooklyn&nbsp;Park</p>
-<p class="mini-quote"><strong>"The report was organized and easy to read and understand."</strong><br>Lila S.,&nbsp;Shoreview</p>
-<p class="mini-quote"><strong>"Prompt response, quick service, and super fast results."</strong><br>Dylan S., St.&nbsp;Paul</p>
+<div class="grid2">
+<figure class="review-card mini"><blockquote>"Professional and easy to work&nbsp;with."</blockquote><figcaption><p><strong>Ryan S.</strong>, Lino&nbsp;Lakes</p></figcaption></figure>
+<figure class="review-card mini"><blockquote>"Prompt response, quick service, and super fast&nbsp;results."</blockquote><figcaption><p><strong>Dylan S.</strong>, St.&nbsp;Paul</p></figcaption></figure>
 </div>
-<div class="more"><a href="https://maps.app.goo.gl/CwZ1ora6D4khSx4t9" target="_blank" rel="noopener" class="btn btn-navy">Read all 64 on Google</a></div>
+<p class="all-reviews"><a href="https://maps.app.goo.gl/CwZ1ora6D4khSx4t9" target="_blank" rel="noopener"><svg class="g" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.58c2.08-1.92 3.28-4.74 3.28-8.1z"></path><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.58-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"></path><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"></path><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"></path></svg><span>Read all 64 reviews</span></a></p>
 </div>
 </section>
 
-<section class="sec band-navy" id="how" aria-labelledby="how-h">
-<div class="wrap how">
-<div class="how-intro">
-<h2 class="h-xl" id="how-h">Three steps.<br><span>Zero hassle.</span></h2>
+<section class="sec band-tan" id="how" aria-labelledby="how-h">
+<div class="wrap split">
+<div class="split-intro">
+<h2 class="h-xl" id="how-h">Three steps<br>Zero hassle</h2>
 <p>Just a number you can stand&nbsp;behind.</p>
 </div>
 <ol class="steps">
-<li><span class="step-n" aria-hidden="true">01</span><div><div class="step-t">Free consult</div><div>Tell me about your situation and get an exact quote.</div></div></li>
-<li><span class="step-n" aria-hidden="true">02</span><div><div class="step-t">Home visit</div><div>About 30-60 minutes.</div></div></li>
-<li><span class="step-n" aria-hidden="true">03</span><div><div class="step-t">Your report</div><div>Court-ready, usually 3-5 days later.</div></div></li>
+<li><span class="step-n" aria-hidden="true">1</span><div><div class="step-t">Free consult</div><div>Tell me about your situation and get an exact quote.</div></div></li>
+<li><span class="step-n" aria-hidden="true">2</span><div><div class="step-t">Home visit</div><div>About 30-60 minutes.</div></div></li>
+<li><span class="step-n" aria-hidden="true">3</span><div><div class="step-t">Your report</div><div>Court-ready, usually 3-5 days later.</div></div></li>
 </ol>
 </div>
 </section>
 
 <section class="sec" id="ben" aria-labelledby="ben-h">
-<div class="wrap">
-<div class="ben-card">
+<div class="wrap ben">
 <div class="ben-photo">
 <div class="snaps">
 <div class="snap snap-hike"><img src="images/snap-hiking.jpg" alt="Ben and his wife hiking by a waterfall" width="900" height="675" loading="lazy"></div>
@@ -398,16 +354,15 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 <p>Questions about your report? I take the time to answer&nbsp;them.</p>
 <p class="cred">Minnesota Certified Residential Appraiser, License&nbsp;#20303548</p>
 <div class="ben-actions">
-<a href="/about" class="btn btn-navy">More about me</a>
+<a href="/about" class="btn btn-line">More about me</a>
 <a href="mailto:hello&#64;metrowide.co" class="link">hello&#64;metrowide.co &rarr;</a>
-</div>
 </div>
 </div>
 </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-labelledby="faq-h">
-<div class="wrap faq">
+<section class="sec band-tan" aria-labelledby="faq-h">
+<div class="wrap split split-top">
 <h2 class="h-xl" id="faq-h">Got questions?</h2>
 <div class="faq-list">
 <details name="faq" open>
@@ -440,12 +395,11 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 
 <section class="final-cta" aria-labelledby="final-h">
 <div class="wrap">
-<span class="kicker">Ready when you are</span>
 <h2 id="final-h">Let's figure out your number</h2>
 <p>Free consult. Exact quote. No&nbsp;pressure.</p>
 <div class="actions">
-<a href="/calendar" class="btn btn-navy">Schedule my free consult</a>
-<a href="tel:6515054400" class="btn btn-white">651-505-4400</a>
+<a href="/calendar" class="btn">Schedule my free consult</a>
+<a href="tel:6515054400" class="btn btn-line-light">651-505-4400</a>
 </div>
 </div>
 </section>
@@ -453,30 +407,24 @@ gtag("config","AW-1062322289/6YHqCNm5rKEdEPGAx_oD",{"phone_conversion_number":"6
 </main>
 <footer class="site-footer">
 <div class="wrap">
-<div class="foot-cols">
-<div class="foot-col">
-<div class="foot-h">Services</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="/divorce-appraisal">Divorce appraisal</a></li><li><a href="/estate-appraisal">Estate appraisal</a></li><li><a href="/selling-your-home">Selling your home</a></li><li><a href="/pmi-removal-appraisal">PMI removal appraisal</a></li><li><a href="/tax-appeal-appraisal">Tax appeal appraisal</a></li></ul>
+<div class="foot">
+<a href="/" class="logo foot-logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#F16556"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#15202B" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
+<div>
+<p class="foot-h">Services</p>
+<ul><li><a href="/divorce-appraisal">Divorce</a></li><li><a href="/estate-appraisal">Estate</a></li><li><a href="/selling-your-home">Selling</a></li><li><a href="/pmi-removal-appraisal">PMI removal</a></li><li><a href="/tax-appeal-appraisal">Tax appeal</a></li></ul>
 </div>
-<div class="foot-col">
-<div class="foot-h">About</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="/about">About Ben</a></li><li><a href="/blog">Blog</a></li><li><a href="/service-area">Areas served</a></li><li><a href="/privacy">Privacy policy</a></li></ul>
+<div>
+<p class="foot-h">About</p>
+<ul><li><a href="/about">About Ben</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/blog">Blog</a></li><li><a href="/service-area">Areas served</a></li><li><a href="/privacy">Privacy policy</a></li></ul>
 </div>
-<div class="foot-col">
-<div class="foot-h">Say hello</div>
-<svg class="squig" viewBox="0 0 120 16" aria-hidden="true" focusable="false"><path d="M2 8 Q12 0 22 8 T42 8 T62 8 T82 8 T102 8 T122 8"></path></svg>
-<ul><li><a href="tel:6515054400">651-505-4400</a></li><li><a href="mailto:hello&#64;metrowide.co">hello&#64;metrowide.co</a></li><li>Serving the Twin Cities&nbsp;metro</li><li class="copy">&copy; 2026 Metrowide&nbsp;Appraisals</li></ul>
+<div class="foot-contact">
+<p class="foot-h">Contact</p>
+<ul><li><a href="tel:6515054400">651-505-4400</a></li><li><a href="mailto:hello&#64;metrowide.co">hello&#64;metrowide.co</a></li></ul>
 </div>
+<p class="foot-copy">&copy; 2026 Metrowide&nbsp;Appraisals</p>
 </div>
-<a href="/" class="foot-logo" aria-label="Metrowide Appraisals home"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M21.7 69.8 A40 40 0 1 1 78.3 69.8 L50 98.1 Z" fill="#FF4F1A"></path><path d="M47 25.4 L5 67.4 M66.3 44.7 L20 91" fill="none" stroke="#0C1538" stroke-width="6.5" stroke-linecap="round"></path></svg><span class="logo-text"><span class="logo-word">Metrowide</span><span class="logo-sub">APPRAISALS</span></span></a>
 </div>
 </footer>
-<div class="callbar">
-<a href="tel:6515054400" aria-label="Call 651-505-4400">651-505-4400</a>
-<a href="/calendar" class="book">Free consult</a>
-</div>
 <script src="/js/site.js" defer></script>
 </body>
 </html>
