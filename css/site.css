@@ -180,7 +180,7 @@ h1,h2,h3{text-wrap:balance}
 .split > *{flex:1 1 320px;min-width:0}
 .split .h-xl{margin-bottom:0}
 .split-intro p{margin-top:16px}
-.steps{list-style:none}
+.steps{list-style:none;border-bottom:1px solid var(--rule-tan)}
 .steps li{border-top:1px solid var(--rule-tan);padding:18px 2px;display:flex;gap:20px;align-items:center;font-size:17px}
 .step-n{font-size:24px;font-weight:800;line-height:1;min-width:22px}
 .step-t{font-size:19px;font-weight:800}
