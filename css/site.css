@@ -164,7 +164,10 @@ h1,h2,h3{text-wrap:balance}
 .notsure a{font-weight:600;text-underline-offset:4px;white-space:nowrap}
 
 /* sample report */
-.sample .lead{max-width:620px;margin:-8px 0 28px}
+/* line break used only where the sentence fits the wider column */
+.br-wide{display:none}
+@media (min-width:761px){.br-wide{display:inline}}
+.sample .lead{max-width:700px;margin:-8px 0 28px}
 .sample-pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .sheet img{width:100%;height:auto;box-shadow:0 10px 28px rgba(21,32,43,.22)}
 .sheet figcaption{margin-top:12px;font-size:16px;font-weight:600}
