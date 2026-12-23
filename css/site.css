@@ -438,3 +438,12 @@ p,li,summary,blockquote,figcaption{text-wrap:pretty}
 .two-values > div{background:var(--card);border:1px solid var(--rule);border-radius:var(--r-card);padding:24px}
 .two-values h3{margin:0 0 6px!important}
 .two-values p{margin:0!important}
+/* hero: keep the review card beside the headline down to 900px */
+@media (min-width:900px){.hero{flex-wrap:nowrap}.hero-copy{flex:1 1 0}}
+@media (min-width:900px) and (max-width:1160px){
+  .hero{column-gap:32px}
+  .hero-review{flex:0 0 320px}
+  .hero-review blockquote{font-size:20px}
+  .hero-actions .btn{flex:1 1 auto;padding:18px 14px}
+  .hero-actions .btn-line-light{flex:0 0 190px}
+}
