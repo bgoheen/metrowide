@@ -114,8 +114,8 @@ h1,h2,h3{text-wrap:balance}
 .hero-sub{margin-top:18px;max-width:560px;font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--on-navy)}
 .hero-sub strong{color:var(--white);font-weight:600}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.hero-actions .btn{flex:0 1 350px;padding:18px 20px}
-.hero-actions .btn-line-light{flex:0 0 230px}
+.hero-actions .btn,.actions .btn{flex:0 1 350px;padding:18px 20px}
+.hero-actions .btn-line-light,.actions .btn-line-light{flex:0 0 230px}
 
 /* hero review card */
 .hero-review{flex:0 0 380px;background:var(--navy-2);border:1px solid var(--navy-line);border-radius:var(--r-card);padding:20px}
@@ -392,7 +392,6 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
 @media (max-width:899px){
   .nav,.hdr-phone{display:none}
   .hdr-mob{display:flex}
-  .hero-actions .btn,.hero-actions .btn-line-light{flex:1 1 100%}
   .hero-review{flex:1 1 300px}
   .hero-review blockquote{margin-top:14px;font-size:19px}
   .rating{margin-top:18px}
@@ -411,7 +410,8 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
 }
 @media (max-width:760px){
   .grid2,.reviews-grid,.values-grid,.blog-list .wrap,.counties,.orgs-grid,.pay-grid{grid-template-columns:minmax(0,1fr)}
-  .page-hero .cta,.mid-cta .cta{width:100%}
+  .page-hero .cta,.mid-cta .cta,.final-cta .cta{width:100%}
+  .hero-actions .btn,.hero-actions .btn-line-light,.actions .btn,.actions .btn-line-light{flex:1 1 100%}
   .article-body{font-size:18px}
   .cal-box,.cal-container{min-height:760px}
 }
@@ -424,7 +424,15 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
 .ac-name{font-size:22px;font-weight:800;line-height:1.2}
 .ac-cred{font-size:15px;font-weight:600;color:var(--navy)}
 .faq-inline{margin:0}
-@media (max-width:520px){.appraiser-card{flex-direction:column;align-items:flex-start;padding:22px}}
+/* phone: photo beside name, text full width below (same as the review cards) */
+@media (max-width:760px){
+  .appraiser-card{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 14px}
+  .appraiser-card > div{display:contents}
+  .appraiser-card img{width:72px;height:72px;grid-row:1/3;object-position:50% 12%}
+  .appraiser-card .ac-name{align-self:end;margin:0;font-size:20px}
+  .appraiser-card .ac-cred{align-self:start;margin:3px 0 0;font-weight:500;line-height:1.35}
+  .appraiser-card p:last-child{grid-column:1/-1;margin-top:16px}
+}
 p,li,summary,blockquote,figcaption{text-wrap:pretty}
 /* service pages: quieter than the homepage, for people sorting out an estate or a divorce */
 .hero-match .wrap{max-width:calc(var(--read) + var(--gut)*2)}
