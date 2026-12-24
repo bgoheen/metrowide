@@ -215,8 +215,12 @@ h1,h2,h3{text-wrap:balance}
 .ben-text h2,.bio-text h2{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:var(--h-sec);line-height:1.2}
 .ben-text p{margin-top:14px}
 .ben-text .cred{font-size:15px;font-weight:600}
+/* license lines: shorter wording on phones so each state stays on one line */
+.lic-short{display:none}
+@media (max-width:600px){.lic-long{display:none}.lic-short{display:inline}}
 .ben-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:22px;align-items:center}
 .ben-actions .link{font-weight:600;text-decoration:none;padding:14px 6px}
+@media (max-width:600px){.ben-actions .link{margin-left:-6px}}
 
 /* faq */
 .faq-list{border-bottom:1px solid var(--rule)}
