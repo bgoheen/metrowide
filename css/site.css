@@ -384,6 +384,12 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
 .payment-icons{display:flex;flex-wrap:wrap;gap:6px}
 .payment-icons span{border:2px solid var(--navy);border-radius:8px;padding:2px 8px;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:3px}
 .pay-foot{text-align:center;margin-top:32px}
+/* phones (upright or sideways): no QR code, they can't scan their own screen */
+.pay-phone{display:none}
+@media (max-width:760px),(pointer:coarse) and (max-height:500px){
+  .qr-wrap,.pay-wide{display:none}
+  .pay-phone{display:inline}
+}
 
 /* ---------- calendar ---------- */
 .cal-page{padding:clamp(24px,4vw,48px) 0 var(--sec)}
