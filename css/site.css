@@ -396,11 +396,11 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
 
 /* ---------- calendar ---------- */
 .cal-page{padding:clamp(24px,4vw,48px) 0 var(--sec)}
-.cal-page .wrap{max-width:1100px}
+.cal-page .wrap{max-width:1080px}
 .cal-page h1{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:var(--h-sec);line-height:1.08}
 .cal-page .lead{margin-top:12px;font-size:19px;max-width:640px}
-.cal-box{margin-top:28px;background:var(--card);border:1px solid var(--rule);border-radius:var(--r-card);overflow:hidden;min-height:680px}
-.cal-container{width:100%;min-height:680px}
+.cal-box{margin-top:28px}
+.cal-container{width:100%;min-height:570px}
 .cal-alt{margin-top:20px;font-weight:600}
 .cal-alt a{color:var(--navy)}
 
@@ -438,7 +438,6 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
   .page-hero .cta,.mid-cta .cta,.final-cta .cta{width:100%}
   .hero-actions .btn,.hero-actions .btn-line-light,.actions .btn,.actions .btn-line-light{flex:1 1 100%}
   .article-body{font-size:18px}
-  .cal-box,.cal-container{min-height:760px}
 }
 @media (max-width:899px){.grid3{grid-template-columns:minmax(0,1fr)}}
 /* appraiser card */
