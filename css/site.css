@@ -422,7 +422,7 @@ main:not(:has(> .final-cta:last-child)) + .site-footer .foot{border-top:0}
   .facts ul{grid-template-columns:minmax(0,1fr);gap:0;padding:6px var(--gut)}
   .facts li{display:flex;align-items:center;gap:18px;padding:16px 0}
   .facts li + li{border-top:1px solid var(--rule)}
-  .facts strong{flex:0 0 132px;font-size:20px;white-space:nowrap}
+  .facts strong{flex:0 0 178px;font-size:20px;white-space:nowrap}
   .facts span{margin:0}
   .sample-pages{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sample-pages .sheet:first-child{grid-column:1/-1}
