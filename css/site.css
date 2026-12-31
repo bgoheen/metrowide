@@ -476,6 +476,7 @@ p,li,summary,blockquote,figcaption{text-wrap:pretty}
 .two-values > div{background:var(--card);border:1px solid var(--rule);border-radius:var(--r-card);padding:24px}
 .two-values h3{margin:0 0 6px!important}
 .two-values p{margin:0!important}
+.two-values + p{margin-top:20px}
 /* hero: keep the review card beside the headline down to 900px */
 @media (min-width:900px){.hero{flex-wrap:nowrap}.hero-copy{flex:1 1 0}}
 @media (min-width:900px) and (max-width:1160px){
